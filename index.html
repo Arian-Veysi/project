@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- هدر سایت -->
+    <header>
+        <h1>کلینیک تخصصی سلامت</h1>
+        <p>سامانه آنلاین نوبت‌دهی پزشکان</p>
+    </header>
+
+    <!-- بخش اصلی سایت -->
+    <main class="container">
+        <!-- فرم رزرو نوبت -->
+        <section class="form-section">
+            <h2>رزرو نوبت جدید</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="fullName">نام و نام خانوادگی بیمار:</label>
+                    <input type="text" id="fullName" required placeholder="مثال: علی احمدی">
+                </div>
+
+                <div class="form-group">
+                    <label for="doctor">انتخاب پزشک:</label>
+                    <select id="doctor" required>
+                        <option value="دکتر محمدی (قلب و عروق)">دکتر محمدی (قلب و عروق)</option>
+                        <option value="دکتر رضایی (داخلی)">دکتر رضایی (داخلی)</option>
+                        <option value="دکتر کریمی (پوست و مو)">دکتر کریمی (پوست و مو)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">تاریخ مراجعه:</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <button type="submit" class="btn">ثبت نوبت</button>
+            </form>
+        </section>
+
+        <!-- بخش نمایش نوبت‌های ثبت شده -->
+        <section class="list-section">
+            <h2>نوبت‌های ثبت‌شده شما</h2>
+            <div id="appointmentsList">
+                <p>هنوز نوبتی ثبت نشده است.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+<script src="script.js"></script>
+</html>
