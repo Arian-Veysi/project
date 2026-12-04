@@ -85,3 +85,6 @@ input, select {
     border-radius: 5px;
     min-height: 50px;
 }
+h2{
+    background-color: aqua;
+}
