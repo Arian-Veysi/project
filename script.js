@@ -51,6 +51,7 @@ bookingForm.addEventListener("submit", (event) => {
     date: document.getElementById("date").value,
     reference: `N-${Date.now().toString().slice(-8)}`
   };
+  hgfjkklk
 
   appointments.unshift(appointment);
   localStorage.setItem("appointments", JSON.stringify(appointments));
